@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #fec5c5, #ffebec);
+}
+
+.container {
+  width: 500px;
+  background: rgb(0, 0, 0);
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgb(112, 38, 38);
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #c54343;
+  font-size: 36px;
+}
+
+.subtitle {
+  color: #c1bebe;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+.example {
+  font-size: 14px;
+  color: #c1bebe;
+  margin-bottom: 25px;
+}
+input {
+  width: 90%;
+  padding: 14px;
+  font-size: 16px;
+  border: 2px solid #ffdde3;
+  border-radius: 12px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+input:focus {
+  border-color: #c92649;
+}
+
+button {
+  margin-top: 25px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 12px;
+  background: #bb2d42;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: #a33030;
+}
+
+.info {
+  margin-top: 25px;
+  font-weight: bold;
+  color: #c1bebe;
+}
+
+.resultBox {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 15px;
+  background: #000000;
+  border: 2px solid #fec7c7;
+}
+
+#result {
+  margin: 0;
+  color: #af2f3e;
+  font-size: 24px;
+}
+
+.footer {
+  margin-top: 25px;
+  font-size: 13px;
+  color: #c1bebe;
+}
